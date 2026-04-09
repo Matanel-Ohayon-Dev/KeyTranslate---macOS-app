@@ -1,0 +1,12 @@
+# Local AI Translation Server Requirements
+# Compatible with PyTorch 2.2.2
+
+torch==2.2.2
+transformers==4.38.0
+sentencepiece==0.2.0
+protobuf==4.25.3
+flask==3.0.2
+sacremoses==0.1.1
+
+# Optional: For faster inference
+# accelerate==0.27.0
