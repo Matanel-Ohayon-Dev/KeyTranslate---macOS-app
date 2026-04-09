@@ -49,19 +49,19 @@
 ## 📸 Screenshots
 
 ### Main Window
-<img src="docs/screenshots/main-window.png" width="400" alt="Main Window">
+<img src="screenshots/main-window.png" width="400" alt="Main Window">
 
 ### Dictionary Manager
-<img src="docs/screenshots/dictionary-manager.png" width="600" alt="Dictionary Manager">
+<img src="screenshots/dictionary-manager.png" width="600" alt="Dictionary Manager">
 
 ### Visual Keyboard Editor
-<img src="docs/screenshots/keyboard-editor.png" width="700" alt="Keyboard Editor">
+<img src="screenshots/keyboard-editor.png" width="700" alt="Keyboard Editor">
 
 ### AI Translation Settings
-<img src="docs/screenshots/ai-settings.png" width="400" alt="AI Settings">
+<img src="screenshots/ai-settings.png" width="400" alt="AI Settings">
 
 ### Clipboard History
-<img src="docs/screenshots/clipboard-history.png" width="500" alt="Clipboard History">
+<img src="screenshots/clipboard-history.png" width="500" alt="Clipboard History">
 
 ---
 
